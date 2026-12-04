@@ -287,9 +287,9 @@ title: "Revised dual simplex algorithm"
     <strong>Second system.</strong> The basic variable $x_3$ is the first one of $\pazocal{B}$, and then ${\boldsymbol  e}_{3} = (1~~0~~0)'$. We solve ${\boldsymbol  u} \; {\boldsymbol  A}_{\pazocal{B}} = {\boldsymbol  e}'_{3}$ and obtain ${\boldsymbol  u} = (1~~0~~0)$. The row of $\bar{\boldsymbol A}$ associated with $x_3$ is then
 
     $$
-    \bar{a}_{31} = {\boldsymbol  u} \; {\boldsymbol  A}_{1} = -1
+    \bar{a}_{3,1} = {\boldsymbol  u} \; {\boldsymbol  A}_{1} = -1
     \qquad \text{and} \qquad
-    \bar{a}_{32} = {\boldsymbol  u} \; {\boldsymbol  A}_{2} = -2 ,
+    \bar{a}_{3,2} = {\boldsymbol  u} \; {\boldsymbol  A}_{2} = -2 ,
     $$
 
     both negative, and then the LP problem is not detected as infeasible.
@@ -302,10 +302,10 @@ title: "Revised dual simplex algorithm"
 
     and then the <strong>pivot column</strong> is $x_1$.
 
-    <strong>Update of the reduced costs.</strong> With $\frac{\bar{c}_1}{\bar{a}_{31}} = 1$ we obtain
+    <strong>Update of the reduced costs.</strong> With $\frac{\bar{c}_1}{\bar{a}_{3,1}} = 1$ we obtain
 
     $$
-    \bar{c}_2 \leftarrow \bar{c}_2 - 1 \cdot \bar{a}_{32} = -3 - 1 \cdot (-2) = -1
+    \bar{c}_2 \leftarrow \bar{c}_2 - 1 \cdot \bar{a}_{3,2} = -3 - 1 \cdot (-2) = -1
     \qquad \text{and} \qquad
     \bar{c}_3 \leftarrow - \, 1 = -1 .
     $$
@@ -362,23 +362,23 @@ title: "Revised dual simplex algorithm"
     and the row of $\bar{\boldsymbol A}$ associated with $x_4$ is
 
     $$
-    \bar{a}_{42} = {\boldsymbol  u} \; {\boldsymbol  A}_{2} = -2 - 4 = -6
+    \bar{a}_{4,2} = {\boldsymbol  u} \; {\boldsymbol  A}_{2} = -2 - 4 = -6
     \qquad \text{and} \qquad
-    \bar{a}_{43} = {\boldsymbol  u} \; {\boldsymbol  A}_{3} = 1 .
+    \bar{a}_{4,3} = {\boldsymbol  u} \; {\boldsymbol  A}_{3} = 1 .
     $$
 
-    <strong>Ratio test.</strong> The only candidate is $x_2$, since $\bar{a}_{42} = -6 < 0$ while $\bar{a}_{43} = 1 \ge 0$:
+    <strong>Ratio test.</strong> The only candidate is $x_2$, since $\bar{a}_{4,2} = -6 < 0$ while $\bar{a}_{4,3} = 1 \ge 0$:
 
     $$
-    \frac{\bar{c}_2}{\bar{a}_{42}} = \frac{-1}{-6} = \frac{1}{6} ,
+    \frac{\bar{c}_2}{\bar{a}_{4,2}} = \frac{-1}{-6} = \frac{1}{6} ,
     $$
 
     and then the <strong>pivot column</strong> is $x_2$.
 
-    <strong>Update of the reduced costs.</strong> With $\frac{\bar{c}_2}{\bar{a}_{42}} = \frac{1}{6}$ we obtain
+    <strong>Update of the reduced costs.</strong> With $\frac{\bar{c}_2}{\bar{a}_{4,2}} = \frac{1}{6}$ we obtain
 
     $$
-    \bar{c}_3 \leftarrow \bar{c}_3 - \frac{1}{6} \cdot \bar{a}_{43} = -1 - \frac{1}{6} = - \, \frac{7}{6}
+    \bar{c}_3 \leftarrow \bar{c}_3 - \frac{1}{6} \cdot \bar{a}_{4,3} = -1 - \frac{1}{6} = - \, \frac{7}{6}
     \qquad \text{and} \qquad
     \bar{c}_4 \leftarrow - \, \frac{1}{6} .
     $$

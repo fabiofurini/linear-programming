@@ -63,8 +63,8 @@ title: "Simplex algorithm"
     \end{pmatrix} ~~~~~~
     {\boldsymbol  A}=
     \begin{pmatrix}
-    a_{11} & a_{12} & \cdots & a_{1n} & 1 & 0 & \cdots & 0 \\
-    a_{21} & a_{22} & \cdots & a_{2n} & 0 & 1 & \cdots & 0 \\
+    a_{1,1} & a_{1,2} & \cdots & a_{1n} & 1 & 0 & \cdots & 0 \\
+    a_{2,1} & a_{2,2} & \cdots & a_{2n} & 0 & 1 & \cdots & 0 \\
     \vdots & \vdots & \ddots & \vdots & \vdots & \vdots & \ddots & \vdots \\
     a_{m1} & a_{m2} & \cdots & a_{mn} & 0 & 0 & \cdots & 1 \\
     \end{pmatrix} ~~~~~~
@@ -1053,8 +1053,8 @@ title: "Simplex algorithm"
     $$
     {\boldsymbol  A}_{\pazocal{N}}=
     \begin{pmatrix}
-    a_{11} & a_{12} & \cdots & a_{1n}\\
-    a_{21} & a_{22} & \cdots & a_{2n}\\
+    a_{1,1} & a_{1,2} & \cdots & a_{1n}\\
+    a_{2,1} & a_{2,2} & \cdots & a_{2n}\\
     \vdots  & \vdots  & \ddots & \vdots \\
     a_{m1} & a_{m2} & \cdots & a_{mn}\\
     \end{pmatrix}
@@ -1352,7 +1352,7 @@ In the same dictionary also $\bar{c}_2 = 2 > 0$, so $x_2$ can be chosen as the p
     \end{cases}
     \end{equation*}
 
-    We perform one pivoting operation with pivot column $x_1$ (since $\bar{c}_1 = 1 > 0$). The only positive value in the column of $x_1$ is $\bar{a}_{41} = 1$, and then $t_m = \frac{1}{1} = 1$ and the pivot row is $x_4$. With $\pazocal{B}= \{1,~~3\}$ and $\pazocal{N}= \{2,~~4\}$, the new dictionary is:
+    We perform one pivoting operation with pivot column $x_1$ (since $\bar{c}_1 = 1 > 0$). The only positive value in the column of $x_1$ is $\bar{a}_{4,1} = 1$, and then $t_m = \frac{1}{1} = 1$ and the pivot row is $x_4$. With $\pazocal{B}= \{1,~~3\}$ and $\pazocal{N}= \{2,~~4\}$, the new dictionary is:
 
     \begin{equation*}
     \begin{cases}
@@ -1367,9 +1367,9 @@ In the same dictionary also $\bar{c}_2 = 2 > 0$, so $x_2$ can be chosen as the p
     The reduced cost of the non-basic variable $x_2$ is $\bar{c}_2 = 2 > 0$, and the values of its column are
 
     $$
-    \bar{a}_{12} = -1 \le 0
+    \bar{a}_{1,2} = -1 \le 0
     \qquad \text{and} \qquad
-    \bar{a}_{32} = 0 \le 0 .
+    \bar{a}_{3,2} = 0 \le 0 .
     $$
 
     Accordingly, no pivot row can be determined and this LP problem is <strong>unbounded</strong>. The corresponding family of feasible solutions $\eqref{RAY}$ is, for every value $t \ge 0$:

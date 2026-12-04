@@ -242,7 +242,7 @@ title: "Exercises · Dual Simplex algorithm"
         \end{cases}
         $$
 
-        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \frac{-2}{-2} = 1$, attained by $x_2$ ($\bar a_{43} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $1$, the value of $\pi_2$ decreases to $0$. Then we have that:
+        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \frac{-2}{-2} = 1$, attained by $x_2$ ($\bar a_{4,3} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $1$, the value of $\pi_2$ decreases to $0$. Then we have that:
 
         - $\pi_4$ becomes dual basic and, accordingly, $x_4$ becomes primal non-basic;
 
@@ -601,7 +601,7 @@ title: "Exercises · Dual Simplex algorithm"
         \end{cases}
         $$
 
-        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \frac{-1}{-3} = \frac{1}{3}$, attained by $x_2$ ($\bar a_{43} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $\frac{1}{3}$, the value of $\pi_2$ decreases to $0$. Then we have that:
+        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \frac{-1}{-3} = \frac{1}{3}$, attained by $x_2$ ($\bar a_{4,3} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $\frac{1}{3}$, the value of $\pi_2$ decreases to $0$. Then we have that:
 
         - $\pi_4$ becomes dual basic and, accordingly, $x_4$ becomes primal non-basic;
 
@@ -975,7 +975,7 @@ title: "Exercises · Dual Simplex algorithm"
         \end{cases}
         $$
 
-        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \frac{-1}{-6} = \frac{1}{6}$, attained by $x_2$ ($\bar a_{43} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $\frac{1}{6}$, the value of $\pi_2$ decreases to $0$. Then we have that:
+        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \frac{-1}{-6} = \frac{1}{6}$, attained by $x_2$ ($\bar a_{4,3} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $\frac{1}{6}$, the value of $\pi_2$ decreases to $0$. Then we have that:
 
         - $\pi_4$ becomes dual basic and, accordingly, $x_4$ becomes primal non-basic;
 
@@ -1378,7 +1378,7 @@ title: "Exercises · Dual Simplex algorithm"
         \end{cases}
         $$
 
-        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \frac{-1}{-3} = \frac{1}{3}$, attained by $x_2$ ($\bar a_{45} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $\frac{1}{3}$, the value of $\pi_2$ decreases to $0$. Then we have that:
+        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \frac{-1}{-3} = \frac{1}{3}$, attained by $x_2$ ($\bar a_{4,5} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $\frac{1}{3}$, the value of $\pi_2$ decreases to $0$. Then we have that:
 
         - $\pi_4$ becomes dual basic and, accordingly, $x_4$ becomes primal non-basic;
 
@@ -2308,7 +2308,7 @@ title: "Exercises · Dual Simplex algorithm"
         \end{cases}
         $$
 
-        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \min \left\{ \frac{-1}{-1}, \frac{0}{-3} \right\} = 0$, attained by $x_3$ ($\bar a_{41} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $0$, the value of $\pi_3$ remains equal to $0$. Then we have that:
+        These are exactly the ratios of the dual simplex algorithm on the row of $x_4$: $s_m = \min \left\{ \frac{-1}{-1}, \frac{0}{-3} \right\} = 0$, attained by $x_3$ ($\bar a_{4,1} = 1 > 0$ gives no candidate). By increasing the value of $\pi_4$ to $0$, the value of $\pi_3$ remains equal to $0$. Then we have that:
 
         - $\pi_4$ becomes dual basic and, accordingly, $x_4$ becomes primal non-basic;
 
@@ -2432,7 +2432,7 @@ title: "Exercises · Dual Simplex algorithm"
         \end{cases}
         $$
 
-        These are exactly the ratios of the dual simplex algorithm on the row of $x_5$: $s_m = \min \left\{ \frac{-2}{-7/3}, \frac{-1}{-8/3} \right\} = \frac{3}{8}$, attained by $x_2$ ($\bar a_{54} = \frac{2}{3} > 0$ gives no candidate). By increasing the value of $\pi_5$ to $\dfrac{3}{8}$, the value of $\pi_2$ decreases to $0$. Then we have that:
+        These are exactly the ratios of the dual simplex algorithm on the row of $x_5$: $s_m = \min \left\{ \frac{-2}{-7/3}, \frac{-1}{-8/3} \right\} = \frac{3}{8}$, attained by $x_2$ ($\bar a_{5,4} = \frac{2}{3} > 0$ gives no candidate). By increasing the value of $\pi_5$ to $\dfrac{3}{8}$, the value of $\pi_2$ decreases to $0$. Then we have that:
 
         - $\pi_5$ becomes dual basic and, accordingly, $x_5$ becomes primal non-basic;
 
@@ -2954,7 +2954,7 @@ title: "Exercises · Dual Simplex algorithm"
         \end{cases}
         $$
 
-        These are exactly the ratios of the dual simplex algorithm on the row of $x_1$: $s_m = \min \left\{ \frac{-3}{-1}, \frac{-1}{-1} \right\} = 1$, attained by $x_4$ ($\bar a_{15} = 1 > 0$ gives no candidate). By increasing the value of $\pi_{1}$ to $1$, the value of $\pi_{4}$ decreases to $0$. Then we have that:
+        These are exactly the ratios of the dual simplex algorithm on the row of $x_1$: $s_m = \min \left\{ \frac{-3}{-1}, \frac{-1}{-1} \right\} = 1$, attained by $x_4$ ($\bar a_{1,5} = 1 > 0$ gives no candidate). By increasing the value of $\pi_{1}$ to $1$, the value of $\pi_{4}$ decreases to $0$. Then we have that:
 
         - $\pi_{1}$ becomes dual basic and, accordingly, $x_{1}$ becomes primal non-basic;
 

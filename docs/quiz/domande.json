@@ -5266,7 +5266,7 @@
      "Non è ottima: conviene aumentare $x_4$, che ha coefficiente positivo nella riga di $x_1$",
      "La soluzione $(2, 3, 0, 0)$ è ottima, ma non è l'unica",
      "La soluzione $(2, 3, 0, 0)$ è l'unica soluzione ottima, con $z(LP) = 10$",
-     "Il problema è illimitato, perché la colonna di $x_4$ ha un coefficiente $\\bar a_{14} < 0$"
+     "Il problema è illimitato, perché la colonna di $x_4$ ha un coefficiente $\\bar a_{1,4} < 0$"
     ],
     "spiegazione": "$\\bar{\\boldsymbol b} = (2, 3) \\ge {\\boldsymbol 0}$ e i costi ridotti $-1, -2$ sono negativi: per le condizioni sufficienti di ottimalità la soluzione è ottima, e i costi ridotti strettamente negativi la rendono unica. Contano i costi ridotti nella riga di $z$, non i coefficienti delle righe."
    },
@@ -5276,7 +5276,7 @@
      "It is not optimal: it pays to increase $x_4$, which has a positive coefficient in the row of $x_1$",
      "The solution $(2, 3, 0, 0)$ is optimal, but not the only one",
      "The solution $(2, 3, 0, 0)$ is the unique optimal solution, with $z(LP) = 10$",
-     "The problem is unbounded, since the column of $x_4$ has a coefficient $\\bar a_{14} < 0$"
+     "The problem is unbounded, since the column of $x_4$ has a coefficient $\\bar a_{1,4} < 0$"
     ],
     "spiegazione": "$\\bar{\\boldsymbol b} = (2, 3) \\ge {\\boldsymbol 0}$ and the reduced costs $-1, -2$ are negative: by the sufficient conditions for optimality the solution is optimal, and strictly negative reduced costs make it unique. What matters are the reduced costs in the row of $z$, not the coefficients of the rows."
    }
@@ -5718,7 +5718,7 @@
      "$\\pazocal{B} = \\{2, 4\\}$, $\\pazocal{N} = \\{1, 3\\}$",
      "$\\pazocal{B} = \\{1, 3\\}$, $\\pazocal{N} = \\{2, 4\\}$"
     ],
-    "spiegazione": "$\\bar{\\boldsymbol b} = {\\boldsymbol b} = (-2, 0)$: la riga pivot è $x_3$. Con ${\\boldsymbol A}_{\\pazocal{B}} = {\\boldsymbol I}$ la sua riga è $\\bar a_{31} = -1$, $\\bar a_{32} = -1$; i rapporti sono $\\frac{-2}{-1} = 2$ e $\\frac{-4}{-1} = 4$, quindi entra $x_1$ ed esce $x_3$."
+    "spiegazione": "$\\bar{\\boldsymbol b} = {\\boldsymbol b} = (-2, 0)$: la riga pivot è $x_3$. Con ${\\boldsymbol A}_{\\pazocal{B}} = {\\boldsymbol I}$ la sua riga è $\\bar a_{3,1} = -1$, $\\bar a_{3,2} = -1$; i rapporti sono $\\frac{-2}{-1} = 2$ e $\\frac{-4}{-1} = 4$, quindi entra $x_1$ ed esce $x_3$."
    },
    "en": {
     "testo": "The problem $\\max\\{-2x_1 - 4x_2 : -x_1 - x_2 + x_3 = -2,~ x_1 - x_2 + x_4 = 0,~ {\\boldsymbol x} \\ge {\\boldsymbol 0}\\}$ (slack variables $x_3, x_4$) is solved by the revised dual simplex algorithm, starting from the dual feasible basis $\\pazocal{B} = \\{3, 4\\}$, $\\pazocal{N} = \\{1, 2\\}$, with ${\\boldsymbol A}_{\\pazocal{B}} = {\\boldsymbol I}$ and reduced costs $\\bar c_1 = -2$, $\\bar c_2 = -4$. Pivot row: the basic variable with the smallest index and $\\bar b_r < 0$; pivot column: $\\min\\{\\bar c_j / \\bar a_{rj} : \\bar a_{rj} < 0\\}$. What is the partition after the first iteration?",
@@ -5728,7 +5728,7 @@
      "$\\pazocal{B} = \\{2, 4\\}$, $\\pazocal{N} = \\{1, 3\\}$",
      "$\\pazocal{B} = \\{1, 3\\}$, $\\pazocal{N} = \\{2, 4\\}$"
     ],
-    "spiegazione": "$\\bar{\\boldsymbol b} = {\\boldsymbol b} = (-2, 0)$: the pivot row is $x_3$. With ${\\boldsymbol A}_{\\pazocal{B}} = {\\boldsymbol I}$ its row is $\\bar a_{31} = -1$, $\\bar a_{32} = -1$; the ratios are $\\frac{-2}{-1} = 2$ and $\\frac{-4}{-1} = 4$, hence $x_1$ enters and $x_3$ leaves."
+    "spiegazione": "$\\bar{\\boldsymbol b} = {\\boldsymbol b} = (-2, 0)$: the pivot row is $x_3$. With ${\\boldsymbol A}_{\\pazocal{B}} = {\\boldsymbol I}$ its row is $\\bar a_{3,1} = -1$, $\\bar a_{3,2} = -1$; the ratios are $\\frac{-2}{-1} = 2$ and $\\frac{-4}{-1} = 4$, hence $x_1$ enters and $x_3$ leaves."
    }
   },
   {
@@ -5748,7 +5748,7 @@
      "Riga pivot $x_4$, colonna pivot $x_3$",
      "Riga pivot $x_4$, colonna pivot $x_2$"
     ],
-    "spiegazione": "${\\boldsymbol A}_{\\pazocal{B}} = \\begin{pmatrix} -1 & 0 \\\\ 1 & 1 \\end{pmatrix}$ dà $\\bar b_1 = 2$, $\\bar b_4 = -2$: riga pivot $x_4$. Con ${\\boldsymbol u} = (1, 1)$ si ha $\\bar a_{42} = -2$ e $\\bar a_{43} = 1$: l'unica candidata è $x_2$. Dopo il pivot si ottiene l'ottimo $(1, 1)$ con $z = -6$."
+    "spiegazione": "${\\boldsymbol A}_{\\pazocal{B}} = \\begin{pmatrix} -1 & 0 \\\\ 1 & 1 \\end{pmatrix}$ dà $\\bar b_1 = 2$, $\\bar b_4 = -2$: riga pivot $x_4$. Con ${\\boldsymbol u} = (1, 1)$ si ha $\\bar a_{4,2} = -2$ e $\\bar a_{4,3} = 1$: l'unica candidata è $x_2$. Dopo il pivot si ottiene l'ottimo $(1, 1)$ con $z = -6$."
    },
    "en": {
     "testo": "The problem $\\max\\{-2x_1 - 4x_2 : -x_1 - x_2 + x_3 = -2,~ x_1 - x_2 + x_4 = 0,~ {\\boldsymbol x} \\ge {\\boldsymbol 0}\\}$ is solved by the revised dual simplex algorithm. At the second iteration $\\pazocal{B} = \\{1, 4\\}$, $\\pazocal{N} = \\{2, 3\\}$, with reduced costs $\\bar c_2 = -2$, $\\bar c_3 = -2$. Pivot row: the basic variable with the smallest index and $\\bar b_r < 0$ ($\\bar{\\boldsymbol b} = {\\boldsymbol A}_{\\pazocal{B}}^{-1}{\\boldsymbol b}$); pivot column: $\\min\\{\\bar c_j / \\bar a_{rj} : \\bar a_{rj} < 0\\}$, with $\\bar a_{rj} = {\\boldsymbol u}{\\boldsymbol A}_j$ and ${\\boldsymbol u}{\\boldsymbol A}_{\\pazocal{B}} = {\\boldsymbol e}'_r$. What are the pivot row and column?",
@@ -5758,7 +5758,7 @@
      "Pivot row $x_4$, pivot column $x_3$",
      "Pivot row $x_4$, pivot column $x_2$"
     ],
-    "spiegazione": "${\\boldsymbol A}_{\\pazocal{B}} = \\begin{pmatrix} -1 & 0 \\\\ 1 & 1 \\end{pmatrix}$ gives $\\bar b_1 = 2$, $\\bar b_4 = -2$: pivot row $x_4$. With ${\\boldsymbol u} = (1, 1)$ we get $\\bar a_{42} = -2$ and $\\bar a_{43} = 1$: the only candidate is $x_2$. After the pivot the optimum $(1, 1)$ with $z = -6$ is reached."
+    "spiegazione": "${\\boldsymbol A}_{\\pazocal{B}} = \\begin{pmatrix} -1 & 0 \\\\ 1 & 1 \\end{pmatrix}$ gives $\\bar b_1 = 2$, $\\bar b_4 = -2$: pivot row $x_4$. With ${\\boldsymbol u} = (1, 1)$ we get $\\bar a_{4,2} = -2$ and $\\bar a_{4,3} = 1$: the only candidate is $x_2$. After the pivot the optimum $(1, 1)$ with $z = -6$ is reached."
    }
   },
   {
@@ -11201,7 +11201,7 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Nello stesso problema ($\\max\\ -x_1 - 3x_2$, $-x_1 - 2x_2 \\le -6$, ${\\boldsymbol x} \\ge {\\boldsymbol 0}$), con la riga $x_3 = -6 + x_1 + 2x_2$ (cioè $\\bar a_{31} = -1$, $\\bar a_{32} = -2$) e costi ridotti $\\bar c_1 = -1$, $\\bar c_2 = -3$, quale colonna entra nel test dei rapporti duale?",
+    "testo": "Nello stesso problema ($\\max\\ -x_1 - 3x_2$, $-x_1 - 2x_2 \\le -6$, ${\\boldsymbol x} \\ge {\\boldsymbol 0}$), con la riga $x_3 = -6 + x_1 + 2x_2$ (cioè $\\bar a_{3,1} = -1$, $\\bar a_{3,2} = -2$) e costi ridotti $\\bar c_1 = -1$, $\\bar c_2 = -3$, quale colonna entra nel test dei rapporti duale?",
     "opzioni": [
      "$x_2$, con rapporto $3$",
      "$x_1$, con rapporto $1$",
@@ -11211,7 +11211,7 @@
     "spiegazione": "Rapporti $\\bar c_j / \\bar a_{3j}$: $\\frac{-1}{-1} = 1$ e $\\frac{-3}{-2} = \\frac32$; il minimo è $1$."
    },
    "en": {
-    "testo": "In the same problem ($\\max\\ -x_1 - 3x_2$, $-x_1 - 2x_2 \\le -6$, ${\\boldsymbol x} \\ge {\\boldsymbol 0}$), with the row $x_3 = -6 + x_1 + 2x_2$ (i.e. $\\bar a_{31} = -1$, $\\bar a_{32} = -2$) and reduced costs $\\bar c_1 = -1$, $\\bar c_2 = -3$, which column enters in the dual ratio test?",
+    "testo": "In the same problem ($\\max\\ -x_1 - 3x_2$, $-x_1 - 2x_2 \\le -6$, ${\\boldsymbol x} \\ge {\\boldsymbol 0}$), with the row $x_3 = -6 + x_1 + 2x_2$ (i.e. $\\bar a_{3,1} = -1$, $\\bar a_{3,2} = -2$) and reduced costs $\\bar c_1 = -1$, $\\bar c_2 = -3$, which column enters in the dual ratio test?",
     "opzioni": [
      "$x_2$, with ratio $3$",
      "$x_1$, with ratio $1$",

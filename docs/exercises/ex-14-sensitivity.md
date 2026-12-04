@@ -62,8 +62,8 @@ title: "Exercises · Sensitivity analysis"
     - The variable $x_1$ is <strong>basic</strong>, and then a change $c_1 \to 4 + \delta$ modifies all the reduced costs. The row of $x_1$ in the matrix $\bar{\boldsymbol A}$ is $(1~~-1)$, with one positive entry, which gives a lower bound on $\delta$, and one negative entry, which gives an upper bound:
 
         $$
-        \underbrace{\frac{\bar c_3}{\bar a_{13}}}_{= \, \frac{-1}{1} \, = \, -1} \; \le \; \delta \; \le \;
-        \underbrace{\frac{\bar c_4}{\bar a_{14}}}_{= \, \frac{-2}{-1} \, = \, 2} ,
+        \underbrace{\frac{\bar c_3}{\bar a_{1,3}}}_{= \, \frac{-1}{1} \, = \, -1} \; \le \; \delta \; \le \;
+        \underbrace{\frac{\bar c_4}{\bar a_{1,4}}}_{= \, \frac{-2}{-1} \, = \, 2} ,
         $$
 
         that is, $-1 \le \delta \le 2$ and then
@@ -77,8 +77,8 @@ title: "Exercises · Sensitivity analysis"
     - The variable $x_2$ is basic as well. The row of $x_2$ in $\bar{\boldsymbol A}$ is $(-1~~2)$, and then
 
         $$
-        \underbrace{\frac{\bar c_4}{\bar a_{24}}}_{= \, \frac{-2}{2} \, = \, -1} \; \le \; \delta \; \le \;
-        \underbrace{\frac{\bar c_3}{\bar a_{23}}}_{= \, \frac{-1}{-1} \, = \, 1} ,
+        \underbrace{\frac{\bar c_4}{\bar a_{2,4}}}_{= \, \frac{-2}{2} \, = \, -1} \; \le \; \delta \; \le \;
+        \underbrace{\frac{\bar c_3}{\bar a_{2,3}}}_{= \, \frac{-1}{-1} \, = \, 1} ,
         $$
 
         that is, $-1 \le \delta \le 1$ and then
@@ -340,14 +340,14 @@ title: "Exercises · Sensitivity analysis"
         = - \, 4 - x_3 + 3 \, x_4 ,
         $$
 
-        that is, $\bar b_5 = -4$, $\bar a_{53} = 1$ and $\bar a_{54} = -3$.
+        that is, $\bar b_5 = -4$, $\bar a_{5,3} = 1$ and $\bar a_{5,4} = -3$.
 
         The extended basis $\pazocal{B}= \{1,~~2,~~5\}$ is still <strong>dual feasible</strong>, since the reduced costs $\bar c_3 = -1$ and $\bar c_4 = -2$ are unchanged, but it is <u>not</u> primal feasible, since $\bar b_5 = -4 < 0$. Accordingly, we use the <strong>dual simplex algorithm</strong>.
 
-    - The pivot row is $x_5$. The only negative entry of its row is $\bar a_{54} = -3$, and then the ratio test gives
+    - The pivot row is $x_5$. The only negative entry of its row is $\bar a_{5,4} = -3$, and then the ratio test gives
 
         $$
-        \frac{\bar c_4}{\bar a_{54}} = \frac{-2}{-3} = \frac{2}{3}
+        \frac{\bar c_4}{\bar a_{5,4}} = \frac{-2}{-3} = \frac{2}{3}
         $$
 
         and the pivot column is $x_4$. After this single dual pivoting operation the basis becomes primal feasible, and the new optimal solution is

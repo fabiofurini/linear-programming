@@ -1772,8 +1772,8 @@ window.QUIZ_GEN = window.QUIZ_GEN || {};
         };
         var fr = cn.map(function (j) { return "\\frac{" + X.cb[j].tex() + "}{" + arj[j].tex() + "}"; }).join(",~ ");
         var spieg = {
-          it: "Si ha $\\bar{\\boldsymbol b} = " + vett(X.bb) + "'$: la riga pivot è $" + xv(r) + "$, di indice minimo fra le variabili in base negative. Poi ${\\boldsymbol u} = " + vett(u) + "$ e " + X.N.map(function (j) { return "$\\bar a_{" + r + j + "} = " + arj[j].tex() + "$"; }).join(", ") + ": $\\min\\{" + fr + "\\}$ è raggiunto da $" + xv(p) + "$.",
-          en: "We have $\\bar{\\boldsymbol b} = " + vett(X.bb) + "'$: the pivot row is $" + xv(r) + "$, the smallest index among the negative basic variables. Then ${\\boldsymbol u} = " + vett(u) + "$ and " + X.N.map(function (j) { return "$\\bar a_{" + r + j + "} = " + arj[j].tex() + "$"; }).join(", ") + ": $\\min\\{" + fr + "\\}$ is attained by $" + xv(p) + "$."
+          it: "Si ha $\\bar{\\boldsymbol b} = " + vett(X.bb) + "'$: la riga pivot è $" + xv(r) + "$, di indice minimo fra le variabili in base negative. Poi ${\\boldsymbol u} = " + vett(u) + "$ e " + X.N.map(function (j) { return "$\\bar a_{" + r + "," + j + "} = " + arj[j].tex() + "$"; }).join(", ") + ": $\\min\\{" + fr + "\\}$ è raggiunto da $" + xv(p) + "$.",
+          en: "We have $\\bar{\\boldsymbol b} = " + vett(X.bb) + "'$: the pivot row is $" + xv(r) + "$, the smallest index among the negative basic variables. Then ${\\boldsymbol u} = " + vett(u) + "$ and " + X.N.map(function (j) { return "$\\bar a_{" + r + "," + j + "} = " + arj[j].tex() + "$"; }).join(", ") + ": $\\min\\{" + fr + "\\}$ is attained by $" + xv(p) + "$."
         };
         return impacchetta(rng, lingua, mk(r, p), sb, testo, spieg, { A: S.A, b: S.b, c: S.c, B: B });
       });

@@ -55,8 +55,8 @@ title: "Linear Programming problems"
         \qquad \qquad
         \underbrace{
         \begin{pmatrix}
-        a_{11} & a_{12} & \dots & \dots & a_{1n}\\
-        a_{21} & a_{22} & \dots & \dots & a_{2n}\\
+        a_{1,1} & a_{1,2} & \dots & \dots & a_{1n}\\
+        a_{2,1} & a_{2,2} & \dots & \dots & a_{2n}\\
         \vdots  & \vdots  & \ddots & \ddots & \vdots \\
         a_{m1} & a_{m2} & \dots & \dots & a_{mn}\\
         \end{pmatrix}
@@ -139,8 +139,8 @@ title: "Linear Programming problems"
     The numerical entries of the two column vectors and the matrix are
 
     \begin{gather*}
-    c_1=5,~c_2=2,~a_{11}=-1,~a_{12}=3,~a_{21}=1,~a_{22}=2,\\
-    a_{31}=3,~a_{32}=-2,~b_1=12,~b_2=12,~b_3=8.
+    c_1=5,~c_2=2,~a_{1,1}=-1,~a_{1,2}=3,~a_{2,1}=1,~a_{2,2}=2,\\
+    a_{3,1}=3,~a_{3,2}=-2,~b_1=12,~b_2=12,~b_3=8.
     \end{gather*}
 
     The problem involves $n=2$ non-negative variables ${\boldsymbol x}= \begin{pmatrix} x_1 \\[1ex] x_2\\ \end{pmatrix}.$
@@ -188,7 +188,7 @@ title: "Linear Programming problems"
     The numerical entries of the two column vectors and the matrix are
 
     $$
-    c_1=-2,~c_2=-4,~a_{11}=-1,~a_{12}=-1,~a_{21}=1,~a_{22}=-1,~b_1=-2,~b_2=0.
+    c_1=-2,~c_2=-4,~a_{1,1}=-1,~a_{1,2}=-1,~a_{2,1}=1,~a_{2,2}=-1,~b_1=-2,~b_2=0.
     $$
 
     The problem involves $n=2$ non-negative decision variables ${\boldsymbol x}= \begin{pmatrix} x_1 \\[1ex] x_2\\ \end{pmatrix}.$
@@ -475,8 +475,8 @@ title: "Linear Programming problems"
         \qquad \qquad
         \underbrace{
         \begin{pmatrix}
-        a_{11} & a_{12} & \dots & \dots & a_{1n}\\
-        a_{21} & a_{22} & \dots & \dots & a_{2n}\\
+        a_{1,1} & a_{1,2} & \dots & \dots & a_{1n}\\
+        a_{2,1} & a_{2,2} & \dots & \dots & a_{2n}\\
         \vdots  & \vdots  & \ddots & \ddots & \vdots \\
         a_{m1} & a_{m2} & \dots & \dots & a_{mn}\\
         \end{pmatrix}
@@ -546,7 +546,7 @@ title: "Linear Programming problems"
     The numerical entries of the two column vectors and the matrix are
 
     $$
-    c_1=2,~c_2=2,~c_3=1,~a_{11}=2,~a_{12}=3,~a_{13}=1,~b_1=4.
+    c_1=2,~c_2=2,~c_3=1,~a_{1,1}=2,~a_{1,2}=3,~a_{1,3}=1,~b_1=4.
     $$
 
     The problem involves $n=3$ non-negative variables ${\boldsymbol x}= \begin{pmatrix} x_1 \\[1ex] x_2 \\[1ex] x_3\\ \end{pmatrix}.$

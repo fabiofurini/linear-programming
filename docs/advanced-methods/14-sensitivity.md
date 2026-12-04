@@ -453,7 +453,7 @@ title: "Sensitivity analysis"
     = - \, \frac{5}{2} + \frac{5}{8} \, x_4 + \frac{1}{8} \, x_5 ,
     $$
 
-    that is, $\bar{a}_{64} = - \, \frac{5}{8}$ and $\bar{a}_{65} = - \, \frac{1}{8}$. The ratio test gives
+    that is, $\bar{a}_{6,4} = - \, \frac{5}{8}$ and $\bar{a}_{6,5} = - \, \frac{1}{8}$. The ratio test gives
 
     $$
     \min \left\{~\underbrace{\frac{-2}{-5/8}}_{= \, \frac{16}{5}},~\underbrace{\frac{-1}{-1/8}}_{= \, 8}~\right\} = \frac{16}{5} ,

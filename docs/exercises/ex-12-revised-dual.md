@@ -150,7 +150,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{3}$, $\bar a_{3j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-1}_{\bar a_{31}} \qquad \underbrace{-1}_{\bar a_{32}}
+        \underbrace{-1}_{\bar a_{3,1}} \qquad \underbrace{-1}_{\bar a_{3,2}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{3j} < 0$, and the ratio test gives:
@@ -246,7 +246,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{4}$, $\bar a_{4j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-2}_{\bar a_{42}} \qquad \underbrace{1}_{\bar a_{43}}
+        \underbrace{-2}_{\bar a_{4,2}} \qquad \underbrace{1}_{\bar a_{4,3}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{4j} < 0$, and the ratio test gives:
@@ -495,7 +495,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{3}$, $\bar a_{3j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-1}_{\bar a_{31}} \qquad \underbrace{-1}_{\bar a_{32}}
+        \underbrace{-1}_{\bar a_{3,1}} \qquad \underbrace{-1}_{\bar a_{3,2}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{3j} < 0$, and the ratio test gives:
@@ -591,7 +591,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{4}$, $\bar a_{4j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-3}_{\bar a_{42}} \qquad \underbrace{1}_{\bar a_{43}}
+        \underbrace{-3}_{\bar a_{4,2}} \qquad \underbrace{1}_{\bar a_{4,3}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{4j} < 0$, and the ratio test gives:
@@ -854,7 +854,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{3}$, $\bar a_{3j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-1}_{\bar a_{31}} \qquad \underbrace{-2}_{\bar a_{32}}
+        \underbrace{-1}_{\bar a_{3,1}} \qquad \underbrace{-2}_{\bar a_{3,2}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{3j} < 0$, and the ratio test gives:
@@ -957,7 +957,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{4}$, $\bar a_{4j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-6}_{\bar a_{42}} \qquad \underbrace{1}_{\bar a_{43}}
+        \underbrace{-6}_{\bar a_{4,2}} \qquad \underbrace{1}_{\bar a_{4,3}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{4j} < 0$, and the ratio test gives:
@@ -1224,7 +1224,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{5}$, $\bar a_{5j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-1}_{\bar a_{51}} \qquad \underbrace{-1}_{\bar a_{52}}
+        \underbrace{-1}_{\bar a_{5,1}} \qquad \underbrace{-1}_{\bar a_{5,2}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{5j} < 0$, and the ratio test gives:
@@ -1327,7 +1327,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{4}$, $\bar a_{4j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-3}_{\bar a_{42}} \qquad \underbrace{1}_{\bar a_{45}}
+        \underbrace{-3}_{\bar a_{4,2}} \qquad \underbrace{1}_{\bar a_{4,5}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{4j} < 0$, and the ratio test gives:
@@ -1585,7 +1585,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{3}$, $\bar a_{3j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-1}_{\bar a_{31}} \qquad \underbrace{-1}_{\bar a_{32}}
+        \underbrace{-1}_{\bar a_{3,1}} \qquad \underbrace{-1}_{\bar a_{3,2}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{3j} < 0$, and the ratio test gives:
@@ -1836,7 +1836,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{3}$, $\bar a_{3j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-2}_{\bar a_{31}} \qquad \underbrace{-1}_{\bar a_{32}}
+        \underbrace{-2}_{\bar a_{3,1}} \qquad \underbrace{-1}_{\bar a_{3,2}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{3j} < 0$, and the ratio test gives:
@@ -1932,7 +1932,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{4}$, $\bar a_{4j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-\frac{5}{2}}_{\bar a_{42}} \qquad \underbrace{-\frac{1}{2}}_{\bar a_{43}}
+        \underbrace{-\frac{5}{2}}_{\bar a_{4,2}} \qquad \underbrace{-\frac{1}{2}}_{\bar a_{4,3}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{4j} < 0$, and the ratio test gives:
@@ -2186,7 +2186,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{4}$, $\bar a_{4j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{1}_{\bar a_{41}} \qquad \underbrace{-1}_{\bar a_{42}} \qquad \underbrace{-3}_{\bar a_{43}}
+        \underbrace{1}_{\bar a_{4,1}} \qquad \underbrace{-1}_{\bar a_{4,2}} \qquad \underbrace{-3}_{\bar a_{4,3}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{4j} < 0$, and the ratio test gives:
@@ -2283,7 +2283,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{5}$, $\bar a_{5j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-\frac{7}{3}}_{\bar a_{51}} \qquad \underbrace{-\frac{8}{3}}_{\bar a_{52}} \qquad \underbrace{\frac{2}{3}}_{\bar a_{54}}
+        \underbrace{-\frac{7}{3}}_{\bar a_{5,1}} \qquad \underbrace{-\frac{8}{3}}_{\bar a_{5,2}} \qquad \underbrace{\frac{2}{3}}_{\bar a_{5,4}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{5j} < 0$, and the ratio test gives:
@@ -2550,7 +2550,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{4}$, $\bar a_{4j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-1}_{\bar a_{41}} \qquad \underbrace{-1}_{\bar a_{42}} \qquad \underbrace{0}_{\bar a_{43}}
+        \underbrace{-1}_{\bar a_{4,1}} \qquad \underbrace{-1}_{\bar a_{4,2}} \qquad \underbrace{0}_{\bar a_{4,3}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{4j} < 0$, and the ratio test gives:
@@ -2654,7 +2654,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{5}$, $\bar a_{5j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-1}_{\bar a_{52}} \qquad \underbrace{-1}_{\bar a_{53}} \qquad \underbrace{0}_{\bar a_{54}}
+        \underbrace{-1}_{\bar a_{5,2}} \qquad \underbrace{-1}_{\bar a_{5,3}} \qquad \underbrace{0}_{\bar a_{5,4}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{5j} < 0$, and the ratio test gives:
@@ -2758,7 +2758,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{1}$, $\bar a_{1j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-1}_{\bar a_{13}} \qquad \underbrace{-1}_{\bar a_{14}} \qquad \underbrace{1}_{\bar a_{15}}
+        \underbrace{-1}_{\bar a_{1,3}} \qquad \underbrace{-1}_{\bar a_{1,4}} \qquad \underbrace{1}_{\bar a_{1,5}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{1j} < 0$, and the ratio test gives:
@@ -2862,7 +2862,7 @@ title: "Exercises · Revised dual simplex algorithm"
         We compute the row of ${\bar{\boldsymbol A}}$ associated with $x_{6}$, $\bar a_{6j} = {\boldsymbol u} \; {\boldsymbol A}_{j}$:
 
         $$
-        \underbrace{-1}_{\bar a_{61}} \qquad \underbrace{-1}_{\bar a_{63}} \qquad \underbrace{0}_{\bar a_{65}}
+        \underbrace{-1}_{\bar a_{6,1}} \qquad \underbrace{-1}_{\bar a_{6,3}} \qquad \underbrace{0}_{\bar a_{6,5}}
         $$
 
         The candidates are the non-basic variables with $\bar a_{6j} < 0$, and the ratio test gives:

@@ -14,20 +14,20 @@ In the exercises of this chapter the intersection point of two supporting hyper-
 
 !!! nota ""
 
-    Given $a_{11},a_{12},a_{21},a_{22},b_1,b_2 \in \R$, if $(a_{11} \; a_{22} - a_{12} \; a_{21}) \neq 0$, we have:
+    Given $a_{1,1},a_{1,2},a_{2,1},a_{2,2},b_1,b_2 \in \R$, if $(a_{1,1} \; a_{2,2} - a_{1,2} \; a_{2,1}) \neq 0$, we have:
 
     \begin{equation*}
     \left\{ \begin{array}{ll}
-    a_{11} \; {x}_1 + a_{12} \; {x}_2  & = b_1\\[2ex]
-    a_{21} \; {x}_1 + a_{22} \; {x}_2  & = b_2
+    a_{1,1} \; {x}_1 + a_{1,2} \; {x}_2  & = b_1\\[2ex]
+    a_{2,1} \; {x}_1 + a_{2,2} \; {x}_2  & = b_2
     \end{array} \right.
     ~~\Longrightarrow~~
     \begin{pmatrix}
     x_1 \\[0.5ex]
     x_2
     \end{pmatrix} = \begin{pmatrix}
-    \frac{b_1 \; a_{22}-a_{12}\;b_2}{a_{11} \; a_{22} - a_{12} \; a_{21}} \\[2ex]
-    \frac{a_{11}\;b_2  - b_{1} \; a_{21}}{a_{11} \; a_{22} - a_{12} \; a_{21}}
+    \frac{b_1 \; a_{2,2}-a_{1,2}\;b_2}{a_{1,1} \; a_{2,2} - a_{1,2} \; a_{2,1}} \\[2ex]
+    \frac{a_{1,1}\;b_2  - b_{1} \; a_{2,1}}{a_{1,1} \; a_{2,2} - a_{1,2} \; a_{2,1}}
     \end{pmatrix}
     \end{equation*}
 

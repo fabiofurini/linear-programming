@@ -63,8 +63,8 @@ title: "Linear optimization problems"
     $$
     \underbrace{
     \begin{pmatrix}
-    a_{11} & a_{12} & \dots & a_{1n}\\
-    a_{21} & a_{22} & \dots & a_{2n}\\
+    a_{1,1} & a_{1,2} & \dots & a_{1n}\\
+    a_{2,1} & a_{2,2} & \dots & a_{2n}\\
     \vdots  & \vdots  & \ddots & \vdots \\
     a_{m1} & a_{m2} & \dots & a_{mn}
     \end{pmatrix}

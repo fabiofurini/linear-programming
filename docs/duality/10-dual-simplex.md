@@ -644,10 +644,10 @@ title: "Dual Simplex algorithm"
     \end{cases}
     \end{equation*}
 
-    The basis is no longer primal feasible, since $\bar b_5 = -3 < 0$. We then perform a dual pivoting operation with pivot row $x_5$. The values of its row are $\bar a_{53} = 1 \ge 0$ and $\bar a_{54} = -1 < 0$, and then $x_4$ is the only candidate and it is the pivot column, with
+    The basis is no longer primal feasible, since $\bar b_5 = -3 < 0$. We then perform a dual pivoting operation with pivot row $x_5$. The values of its row are $\bar a_{5,3} = 1 \ge 0$ and $\bar a_{5,4} = -1 < 0$, and then $x_4$ is the only candidate and it is the pivot column, with
 
     $$
-    s_m = \frac{\bar c_4}{\bar a_{54}} = \frac{-\frac{1}{6}}{-1} = \frac{1}{6} .
+    s_m = \frac{\bar c_4}{\bar a_{5,4}} = \frac{-\frac{1}{6}}{-1} = \frac{1}{6} .
     $$
 
     Updating the dictionary, with $\pazocal{B}= \{1,~~2,~~4\}$ and $\pazocal{N}= \{3,~~5\}$, we obtain:
@@ -715,10 +715,10 @@ title: "Dual Simplex algorithm"
     \end{cases}
     \end{equation*}
 
-    We perform a dual pivoting operation with pivot row $x_6$. The values of its row are $\bar a_{63} = \frac{5}{6} \ge 0$ and $\bar a_{64} = -\frac{1}{6} < 0$, and then $x_4$ is the pivot column, with
+    We perform a dual pivoting operation with pivot row $x_6$. The values of its row are $\bar a_{6,3} = \frac{5}{6} \ge 0$ and $\bar a_{6,4} = -\frac{1}{6} < 0$, and then $x_4$ is the pivot column, with
 
     $$
-    s_m = \frac{\bar c_4}{\bar a_{64}} = \frac{-\frac{1}{6}}{-\frac{1}{6}} = 1 .
+    s_m = \frac{\bar c_4}{\bar a_{6,4}} = \frac{-\frac{1}{6}}{-\frac{1}{6}} = 1 .
     $$
 
     Updating the dictionary, with $\pazocal{B}= \{1,~~2,~~4,~~5\}$ and $\pazocal{N}= \{3,~~6\}$, we obtain:
@@ -804,7 +804,7 @@ title: "Dual Simplex algorithm"
 
     All the reduced costs are non-positive, and then the basis is dual feasible.
 
-    <strong>Step b.</strong> The pivot row is $x_3$, since $\bar b_3 = -2 < 0$. The values of its row are $\bar a_{31} = -1 < 0$ and $\bar a_{32} = -1 < 0$, and then both non-basic variables are candidates:
+    <strong>Step b.</strong> The pivot row is $x_3$, since $\bar b_3 = -2 < 0$. The values of its row are $\bar a_{3,1} = -1 < 0$ and $\bar a_{3,2} = -1 < 0$, and then both non-basic variables are candidates:
 
     $$
     s_m = \min \left\{~\underbrace{\frac{0}{-1}}_{= \, 0},~\underbrace{\frac{0}{-1}}_{= \, 0}~\right\} = 0 ,
@@ -1214,7 +1214,7 @@ title: "Dual Simplex algorithm"
     \end{cases}
     \end{equation*}
 
-    The reduced costs and the objective value coincide with those computed in <span style="color:#1971c2">[Example 10.7](#box-9-ex-dsx-pivot)</span>, as expected, and the value of the entering variable is $\bar b_1 = \frac{\bar b_3}{\bar a_{31}} = \frac{-6}{-1} = 6 \ge 0$.
+    The reduced costs and the objective value coincide with those computed in <span style="color:#1971c2">[Example 10.7](#box-9-ex-dsx-pivot)</span>, as expected, and the value of the entering variable is $\bar b_1 = \frac{\bar b_3}{\bar a_{3,1}} = \frac{-6}{-1} = 6 \ge 0$.
 
 ## 10.5 Pseudo-code of the dual simplex algorithm
 
@@ -1300,7 +1300,7 @@ title: "Dual Simplex algorithm"
 
     All the reduced costs are non-positive, but the basic solution is <u>not</u> feasible, since $\bar b_3 = -6 < 0$ and $\bar b_4 = -6 < 0$.
 
-    <strong>First dual pivoting operation.</strong> The pivot row is $x_3$, the basic variable with negative value having the smallest index. The values of its row are $\bar a_{31} = -1 < 0$ and $\bar a_{32} = -2 < 0$, and then both non-basic variables are candidates:
+    <strong>First dual pivoting operation.</strong> The pivot row is $x_3$, the basic variable with negative value having the smallest index. The values of its row are $\bar a_{3,1} = -1 < 0$ and $\bar a_{3,2} = -2 < 0$, and then both non-basic variables are candidates:
 
     $$
     \min \left\{~\underbrace{\frac{-1}{-1}}_{= \, 1},~\underbrace{\frac{-3}{-2}}_{= \, \frac{3}{2}}~\right\} = s_m = 1
@@ -1321,7 +1321,7 @@ title: "Dual Simplex algorithm"
 
     The reduced costs are still all non-positive, as expected, but the basic solution is still not feasible.
 
-    <strong>Second dual pivoting operation.</strong> The pivot row is $x_4$, the basic variable with negative value having the smallest index ($\bar b_4 = -12$, $\bar b_5 = -9$). The only negative value of its row is $\bar a_{42} = -6$, and then the pivot column is $x_2$, with dual step $s_m = \frac{\bar c_2}{\bar a_{42}} = \frac{-1}{-6} = \frac{1}{6}$ and new objective value $\bar z + s_m \, \bar b_4 = -6 + \frac{1}{6} \cdot (-12) = -8$. The new dictionary, with $\pazocal{B}= \{1,~~2,~~5\}$ and $\pazocal{N}= \{3,~~4\}$, is:
+    <strong>Second dual pivoting operation.</strong> The pivot row is $x_4$, the basic variable with negative value having the smallest index ($\bar b_4 = -12$, $\bar b_5 = -9$). The only negative value of its row is $\bar a_{4,2} = -6$, and then the pivot column is $x_2$, with dual step $s_m = \frac{\bar c_2}{\bar a_{4,2}} = \frac{-1}{-6} = \frac{1}{6}$ and new objective value $\bar z + s_m \, \bar b_4 = -6 + \frac{1}{6} \cdot (-12) = -8$. The new dictionary, with $\pazocal{B}= \{1,~~2,~~5\}$ and $\pazocal{N}= \{3,~~4\}$, is:
 
     \begin{equation*}
     \begin{cases}
@@ -1399,7 +1399,7 @@ title: "Dual Simplex algorithm"
     \end{cases}
     \end{equation*}
 
-    <strong>First dual pivoting operation.</strong> By the smallest-index rule the pivot row is $x_3$, whose value is $\bar b_3 = -6 < 0$. The values of its row are $\bar a_{31} = -1 < 0$ and $\bar a_{32} = -2 < 0$, and then both non-basic variables are candidates:
+    <strong>First dual pivoting operation.</strong> By the smallest-index rule the pivot row is $x_3$, whose value is $\bar b_3 = -6 < 0$. The values of its row are $\bar a_{3,1} = -1 < 0$ and $\bar a_{3,2} = -2 < 0$, and then both non-basic variables are candidates:
 
     $$
     \min \left\{~\underbrace{\frac{-2}{-1}}_{= \, 2},~\underbrace{\frac{-1}{-2}}_{= \, \frac{1}{2}}~\right\} = \frac{1}{2}
@@ -1418,7 +1418,7 @@ title: "Dual Simplex algorithm"
     \end{cases}
     \end{equation*}
 
-    <strong>Second dual pivoting operation.</strong> Two basic variables have a negative value, $x_4$ and $x_5$: by the smallest-index rule the pivot row is $x_4$. The values of its row are $\bar a_{41} = -\frac{3}{2} < 0$ and $\bar a_{43} = -\frac{1}{2} < 0$, and then both non-basic variables are candidates:
+    <strong>Second dual pivoting operation.</strong> Two basic variables have a negative value, $x_4$ and $x_5$: by the smallest-index rule the pivot row is $x_4$. The values of its row are $\bar a_{4,1} = -\frac{3}{2} < 0$ and $\bar a_{4,3} = -\frac{1}{2} < 0$, and then both non-basic variables are candidates:
 
     $$
     \min \left\{~\underbrace{\frac{-\frac{3}{2}}{-\frac{3}{2}}}_{= \, 1},~\underbrace{\frac{-\frac{1}{2}}{-\frac{1}{2}}}_{= \, 1}~\right\} = 1 .
@@ -1462,9 +1462,9 @@ title: "Dual Simplex algorithm"
     <strong>Third dual pivoting operation.</strong> The only basic variable with a negative value is $x_5$, whose row has values
 
     $$
-    \bar a_{53} = \frac{1}{3} \ge 0
+    \bar a_{5,3} = \frac{1}{3} \ge 0
     \qquad \text{and} \qquad
-    \bar a_{54} = \frac{1}{3} \ge 0 ,
+    \bar a_{5,4} = \frac{1}{3} \ge 0 ,
     $$
 
     that is, <u>all non-negative</u>. By the certificate of infeasibility, the LP problem of <span style="color:#1971c2">[Example 10.10](#box-12-ex-dsx-inf)</span> is <strong>infeasible</strong>.
@@ -1483,7 +1483,7 @@ title: "Dual Simplex algorithm"
 
     in contradiction with the non-negativity of $x_5$. Accordingly, no feasible solution exists.
 
-    The certificate was already available in the previous dictionary, where the row of $x_5$ was $x_5 = -1 - \frac{1}{2}\,x_1 - \frac{1}{2}\,x_3$ with all non-negative values $\bar a_{51}, \bar a_{53}$: the smallest-index rule selected $x_4$ first. A certificate of infeasibility can be read in any row with $\bar b_r < 0$ and $\bar a_{rj} \ge 0$ for every $j \in \pazocal{N}$, even if it is not the pivot row.
+    The certificate was already available in the previous dictionary, where the row of $x_5$ was $x_5 = -1 - \frac{1}{2}\,x_1 - \frac{1}{2}\,x_3$ with all non-negative values $\bar a_{5,1}, \bar a_{5,3}$: the smallest-index rule selected $x_4$ first. A certificate of infeasibility can be read in any row with $\bar b_r < 0$ and $\bar a_{rj} \ge 0$ for every $j \in \pazocal{N}$, even if it is not the pivot row.
 
 ## 10.6 Solving the dual problem with the simplex algorithm
 

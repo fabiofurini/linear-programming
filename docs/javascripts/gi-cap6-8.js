@@ -303,16 +303,16 @@
         return r;
       }
       if (s.esito === "illimitato") {
-        return r + T(`La colonna \\(${xv(s.p)}\\) non ha coefficienti \\(\\bar a_{i${s.p + 1}} > 0\\): il problema è illimitato.`,
-          `Column \\(${xv(s.p)}\\) has no coefficient \\(\\bar a_{i${s.p + 1}} > 0\\): the problem is unbounded.`);
+        return r + T(`La colonna \\(${xv(s.p)}\\) non ha coefficienti \\(\\bar a_{i,${s.p + 1}} > 0\\): il problema è illimitato.`,
+          `Column \\(${xv(s.p)}\\) has no coefficient \\(\\bar a_{i,${s.p + 1}} > 0\\): the problem is unbounded.`);
       }
       const pos = s.positivi.map((j) => `\\bar c_{${j + 1}} = ${s.c[j].tex()}`).join("\\), \\(");
       r += T(`${tinta(C.a, "Colonna pivot")}: costi ridotti positivi \\(${pos}\\); regola di Bland (indice minimo): entra \\(${colTex(C.a, xv(s.p))}\\).<br>`,
         `${tinta(C.a, "Pivot column")}: positive reduced costs \\(${pos}\\); Bland's rule (smallest index): \\(${colTex(C.a, xv(s.p))}\\) enters.<br>`);
       const rap = s.rapporti.map((q) => `${xv(q.j)}\\!: ${s.b[q.i].tex()} \\,/\\, ${s.A[q.i][s.p].tex()} = ${q.t.tex()}`).join("\\); \\(");
       const esce = s.B[s.r];
-      r += T(`${tinta(C.b, "Riga pivot")}: rapporti \\(\\bar b_i / \\bar a_{i${s.p + 1}}\\) con \\(\\bar a_{i${s.p + 1}} > 0\\): \\(${rap}\\); il minimo è \\(t_m = ${s.tm.tex()}\\): esce \\(${colTex(C.b, xv(esce))}\\).<br>`,
-        `${tinta(C.b, "Pivot row")}: ratios \\(\\bar b_i / \\bar a_{i${s.p + 1}}\\) with \\(\\bar a_{i${s.p + 1}} > 0\\): \\(${rap}\\); the minimum is \\(t_m = ${s.tm.tex()}\\): \\(${colTex(C.b, xv(esce))}\\) leaves.<br>`);
+      r += T(`${tinta(C.b, "Riga pivot")}: rapporti \\(\\bar b_i / \\bar a_{i,${s.p + 1}}\\) con \\(\\bar a_{i,${s.p + 1}} > 0\\): \\(${rap}\\); il minimo è \\(t_m = ${s.tm.tex()}\\): esce \\(${colTex(C.b, xv(esce))}\\).<br>`,
+        `${tinta(C.b, "Pivot row")}: ratios \\(\\bar b_i / \\bar a_{i,${s.p + 1}}\\) with \\(\\bar a_{i,${s.p + 1}} > 0\\): \\(${rap}\\); the minimum is \\(t_m = ${s.tm.tex()}\\): \\(${colTex(C.b, xv(esce))}\\) leaves.<br>`);
       const nuovo = S.passi[k + 1];
       r += T(`Lungo lo spigolo ${tinta(C.a, "tratteggiato")} \\(${xv(s.p)}\\) sale da \\(0\\) a \\(${s.tm.tex()}\\): si arriva in \\(${coppiaQ(nuovo.vertice)}\\) e \\(z\\) cresce di \\(\\bar c_{${s.p + 1}}\\, t_m = ${nuovo.z.meno(s.z).tex()}\\).`,
         `Along the ${tinta(C.a, "dashed")} edge \\(${xv(s.p)}\\) grows from \\(0\\) to \\(${s.tm.tex()}\\): we reach \\(${coppiaQ(nuovo.vertice)}\\) and \\(z\\) increases by \\(\\bar c_{${s.p + 1}}\\, t_m = ${nuovo.z.meno(s.z).tex()}\\).`);

@@ -100,8 +100,8 @@ title: "Phase 0 of the simplex algorithm"
     \quad
     {\boldsymbol  A}=
     \begin{pmatrix}
-    -1 & a_{11} & \dots & a_{1n} &1& \dots&0\\
-    -1 & a_{21} & \dots & a_{2n}&0& \dots&0\\
+    -1 & a_{1,1} & \dots & a_{1n} &1& \dots&0\\
+    -1 & a_{2,1} & \dots & a_{2n}&0& \dots&0\\
     \vdots & \vdots & \dots & \vdots &\vdots& \dots&\vdots\\
     -1 & a_{m1} & \dots & a_{mn}&0& \dots&1\\
     \end{pmatrix}
@@ -284,7 +284,7 @@ title: "Phase 0 of the simplex algorithm"
 
     The associated basic feasible solution is $\bar x_0 = 3$, $\bar x_4 = 5$, $\bar x_5 = 9$ and $\bar x_1 = \bar x_2 = \bar x_3 = 0$, of value $-w = -3$.
 
-    <strong>First pivoting operation.</strong> The reduced cost of $x_1$ is $\bar c_1 = 1 > 0$, and then the pivot column is $x_1$. The values of its column are $\bar a_{01} = 1$ and $\bar a_{51} = 2$, and then
+    <strong>First pivoting operation.</strong> The reduced cost of $x_1$ is $\bar c_1 = 1 > 0$, and then the pivot column is $x_1$. The values of its column are $\bar a_{0,1} = 1$ and $\bar a_{5,1} = 2$, and then
 
     $$
     t_m = \min \left\{~\frac{3}{1},~\frac{9}{2}~\right\} = 3
@@ -376,7 +376,7 @@ title: "Phase 0 of the simplex algorithm"
 
     Starting from the initial dictionary of <span style="color:#1971c2">[Example 8.1](#box-4-ex-aux-1)</span> determined by the Phase $0$, we execute the simplex algorithm.
 
-    <strong>First pivoting operation.</strong> The reduced cost of $x_2$ is $\bar c_2 = 1 > 0$, and then the pivot column is $x_2$. The values of its column are $\bar a_{12} = 1$ and $\bar a_{42} = 2$, and then
+    <strong>First pivoting operation.</strong> The reduced cost of $x_2$ is $\bar c_2 = 1 > 0$, and then the pivot column is $x_2$. The values of its column are $\bar a_{1,2} = 1$ and $\bar a_{4,2} = 2$, and then
 
     $$
     t_m = \min \left\{~\frac{3}{1},~\frac{5}{2}~\right\} = \frac{5}{2}
@@ -395,7 +395,7 @@ title: "Phase 0 of the simplex algorithm"
     \end{cases}
     \end{equation*}
 
-    <strong>Second pivoting operation.</strong> The reduced cost of $x_3$ is $\bar c_3 = \frac{3}{2} > 0$, and then the pivot column is $x_3$. The only positive value in its column is $\bar a_{53} = 1$, and then $t_m = \frac{3}{1} = 3$ and the pivot row is $x_5$. The new dictionary, with $\pazocal{B}= \{1,~~2,~~3\}$ and $\pazocal{N}= \{4,~~5\}$, is:
+    <strong>Second pivoting operation.</strong> The reduced cost of $x_3$ is $\bar c_3 = \frac{3}{2} > 0$, and then the pivot column is $x_3$. The only positive value in its column is $\bar a_{5,3} = 1$, and then $t_m = \frac{3}{1} = 3$ and the pivot row is $x_5$. The new dictionary, with $\pazocal{B}= \{1,~~2,~~3\}$ and $\pazocal{N}= \{4,~~5\}$, is:
 
     \begin{equation*}
     \begin{cases}
@@ -467,7 +467,7 @@ title: "Phase 0 of the simplex algorithm"
     \end{cases}
     \end{equation*}
 
-    <strong>First pivoting operation.</strong> The pivot column is $x_1$, since $\bar c_1 = 1 > 0$. The values of its column are $\bar a_{01} = 1$ and $\bar a_{31} = 2$, and then $t_m = \min \left\{~\frac{4}{1},~\frac{6}{2}~\right\} = 3$ and the pivot row is $x_3$. The new dictionary, with $\pazocal{B}= \{0,~~1\}$ and $\pazocal{N}= \{2,~~3,~~4\}$, is:
+    <strong>First pivoting operation.</strong> The pivot column is $x_1$, since $\bar c_1 = 1 > 0$. The values of its column are $\bar a_{0,1} = 1$ and $\bar a_{3,1} = 2$, and then $t_m = \min \left\{~\frac{4}{1},~\frac{6}{2}~\right\} = 3$ and the pivot row is $x_3$. The new dictionary, with $\pazocal{B}= \{0,~~1\}$ and $\pazocal{N}= \{2,~~3,~~4\}$, is:
 
     \begin{equation*}
     \begin{cases}
